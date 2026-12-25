@@ -20,7 +20,9 @@ Match copy to the actual state and supported actions. Keep essential instruction
 - A heading does not need a subtitle, and a card does not need a description.
 - Use an icon when the meaning is clear without words, and a tooltip or disclosure for secondary explanation the current decision does not need. Never move deleted repetition into a tooltip.
 - State a qualifier or disclaimer once, where it changes a decision. Drop obvious ones, such as "optional" beside a toggle or a tax note repeated on every price.
+- When an option or selector is hidden in a single-choice state, update nearby copy so it never refers to switching or using the absent control.
 - Show identifiers and values users recognize, never internal IDs, enum values, provider codes, or raw ISO timestamps.
+- Show a saved status or date for stored secrets instead of fake bullet placeholders, and never label a reachability or transport check as verified credentials.
 - Keep established labels and calls to action unless the task changes them, and use one term per concept across every surface.
 - On landing and pricing pages, lead with what distinguishes the product, not features every alternative has.
 - A timeout does not prove an operation failed. Never invent success, guarantees, or safe retry.
